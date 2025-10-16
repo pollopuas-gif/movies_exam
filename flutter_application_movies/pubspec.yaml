@@ -1,0 +1,45 @@
+name: flutter_application_movies
+description: "Flutter app para consumir la API de TMDb (prueba técnica Flutter Developer)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 🧩 UI & Estilos
+  cupertino_icons: ^1.0.8
+
+  # 🌐 HTTP requests (para consumir la API de TMDb)
+  http: ^1.2.2
+
+  # 💾 Cache local (para modo offline)
+  shared_preferences: ^2.3.2
+
+  # 🔗 Abrir enlaces externos (para ver trailers en YouTube)
+  url_launcher: ^6.3.0
+
+  # 🔐 Variables de entorno (leer TMDB_API_KEY desde .env)
+  flutter_dotenv: ^5.1.0
+
+  # 🧠 Animaciones / utilidades (para transiciones suaves)
+  flutter_animate: ^4.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # 🧹 Buenas prácticas y linting
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # 📦 Assets del proyecto (si luego agregas íconos o imágenes)
+  assets:
+    - assets/
+    - .env
